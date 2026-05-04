@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "/mnt/data/auto-test-agent/tests",
+    "-q"
+  ],
+  "return_code": 0,
+  "stdout": "..........                                                               [100%]\n10 passed in 0.26s\n",
+  "stderr": "",
+  "report_path": "/mnt/data/auto-test-agent/reports/pytest_report_20260504_112501.txt",
+  "json_path": "/mnt/data/auto-test-agent/reports/pytest_report_20260504_112501.json"
+}

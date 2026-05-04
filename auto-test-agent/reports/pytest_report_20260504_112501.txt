@@ -1,0 +1,9 @@
+Command: /opt/pyvenv/bin/python -m pytest /mnt/data/auto-test-agent/tests -q
+Return code: 0
+
+===== STDOUT =====
+..........                                                               [100%]
+10 passed in 0.26s
+
+===== STDERR =====
+
